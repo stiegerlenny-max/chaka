@@ -1,0 +1,15 @@
+Chaka Laka Client
+=================
+
+Fabric client mod project for Minecraft 1.21.11 / Java 21.
+
+New training modules (category Macro):
+- Auto Kart: detects a TNT minecart in the main/off hand and reminds the player to use it manually.
+- Anchor Macro: equipment/readiness prompt for manual respawn-anchor practice.
+- Crystal Macro: equipment/readiness prompt for manual end-crystal practice.
+- Mace Movement: shows whether the player is moving upward, falling, or neutral while holding a mace.
+
+These additions are training/HUD helpers only; they do not automatically place, click, or attack.
+
+Open the project in IntelliJ IDEA or build with `gradlew.bat build` on a machine with internet access
+so Gradle can download the wrapper distribution and Fabric dependencies.
